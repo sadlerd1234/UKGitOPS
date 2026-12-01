@@ -13,7 +13,7 @@
 
 org_settings:
   webhook_settings
-    activities_webhook
+    activities_webhook:
       enable_activities_webhook: true
       destination_url: https://webhook.site/46199cbe-b712-4d8e-8a15-081fc8d9e428
 
