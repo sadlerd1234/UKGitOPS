@@ -7,4 +7,5 @@
   - name: Uptime over 30 days
     platform: darwin
     description: Hosts with an update greater than 30 days
+    query: SELECT 1 FROM uptime WHERE days > 30
     label_membership_type: dynamic
