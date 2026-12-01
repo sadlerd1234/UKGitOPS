@@ -4,3 +4,7 @@
     criteria:
       vital: end_user_idp_department
       value: Engineering
+  - name: Uptime over 30 days
+    platform: darwin
+    description: Hosts with an update greater than 30 days
+    label_membership_type: dynamic
