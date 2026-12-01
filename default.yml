@@ -12,6 +12,9 @@
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 
 org_settings:
+  webhook_settings
+    activities_webhook
+      enable_activities_webhook: truedestination_url: https://webhook.site/46199cbe-b712-4d8e-8a15-081fc8d9e428
   fleet_desktop:
     transparency_url: https://universalmusic.com
   org_info:
@@ -23,7 +26,7 @@ org_settings:
     # Read more:
     #   • https://fleetdm.com/docs/configuration/yaml-files#org-info
     ###########################################################
-    org_name: UMG
+    org_name: Daveo
 
   server_settings:
     ###########################################################
