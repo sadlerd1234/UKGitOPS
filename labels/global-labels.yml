@@ -9,3 +9,7 @@
     description: Hosts with an update greater than 30 days
     query: SELECT 1 FROM uptime WHERE days > 30
     label_membership_type: dynamic
+  - name: macOS 27 beta testers
+    descritption: Host enrolled in beta program
+    label_membership_type: manual
+    host:
