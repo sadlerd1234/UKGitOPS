@@ -12,4 +12,4 @@
   - name: macOS 27 beta testers
     descritption: Host enrolled in beta program
     label_membership_type: manual
-    host:
+    hosts:
